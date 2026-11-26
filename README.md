@@ -1,17 +1,26 @@
 
 # hey! my name is czcx.
-# i am the cyber security before it becomes codex security
+# i like cyber security and breaking things that were meant to not break
+
+### i mostly code in
+- swift :)
+- javascript bc typecript is weird
+- kotlin
+- html & css but i don't like either
+- i read but never ever again will i write assembly code
+  
+### info about me aka fun facts
+- probably on a free period
+- i really like breaking apps (breakme@czz.cx for pentesting questions)
+- i never use apps correctly, i break them, fix them, and use my updated version.
+- i havent actually made an app in like a year, i just break and fix
+- i have a cve pending!
 
 
-### i speak
-- SWIFT AND SWIFT UI (#1 btw)
-- Javascript & Typescript but we all know which one is better
-- legit on Java for Minecraft mods
-- HTML & CSS obviously
-- barely know it but C (thanks vex v5) pls send help
-- Evrything else thats not assembly 😅
 
-### wya
-- im either on my free period, in class, or breaking something related to some random launch daemon
-- IF YOU FIND OUT HOW TO ROOT ESCALATE A FREAKING LAUNCH DAEMON YOU BETTER EMAIL ME (daemon@czz.cx)
-- PLEASE TALK TO ME IF YOU LIKE CYBER
+
+
+
+
+
+___the square always fits in the rectangle hole___
